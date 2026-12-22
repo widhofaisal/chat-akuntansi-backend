@@ -19,7 +19,7 @@ torch==2.2.0
 numpy==1.24.3
 
 # LLM Integration
-requests==2.31.0
+requests==2.33.0
 httpx==0.26.0
 
 # Utilities
